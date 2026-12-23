@@ -1,7 +1,7 @@
 // Generates stats.svg and top-langs.svg as static assets committed to the
 // `output` branch, instead of depending on the shared, frequently-overloaded
 // github-readme-stats.vercel.app instance. Runs in CI (see
-// .github/workflows/snake.yml) with GITHUB_TOKEN for a higher rate limit;
+// .github/workflows/profile-assets.yml) with GITHUB_TOKEN for a higher rate limit;
 // works with any public GitHub token when run locally for testing.
 import fs from "node:fs/promises";
 
