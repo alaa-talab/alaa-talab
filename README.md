@@ -93,6 +93,14 @@ I run **[Astrovate](https://astrovate.space)**, a creative technology studio in 
 
 <br/>
 
+### 🎮 After hours
+
+<a href="https://github.com/alaa-talab/world-armies"><img src="assets/world-armies.webp" width="100%" alt="A column of Jordanian M60 Phoenix tanks in World Armies" /></a>
+<br/><b><a href="https://github.com/alaa-talab/world-armies">World Armies</a></b> · Game mod, in development
+<br/><sub>A free fan-made mod for Command & Conquer Generals: Zero Hour. 14 real armies, 42 battles, and jets that land on a moving carrier. EA has not endorsed and does not support this product.</sub>
+
+<br/>
+
 ### 🛠️ Tech stack
 
 <p align="left">
